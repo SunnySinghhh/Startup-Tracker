@@ -1,0 +1,8 @@
+{"company_id": "custom:anthropic", "github_forks": 101488, "github_repos": 100, "github_stars": 742598, "snapshot_date": "2026-12-02", "source": "github"}
+{"company_id": "custom:databricks", "github_forks": 16471, "github_repos": 100, "github_stars": 39401, "snapshot_date": "2026-12-02", "source": "github"}
+{"company_id": "custom:figma", "github_forks": 2043, "github_repos": 100, "github_stars": 10719, "snapshot_date": "2026-12-02", "source": "github"}
+{"company_id": "custom:linear", "github_forks": 503, "github_repos": 26, "github_stars": 2285, "snapshot_date": "2026-12-02", "source": "github"}
+{"company_id": "custom:vercel", "github_forks": 83462, "github_repos": 100, "github_stars": 524232, "snapshot_date": "2026-12-02", "source": "github"}
+{"company_id": "yc:airbyte", "github_forks": 6355, "github_repos": 69, "github_stars": 24176, "headcount": 90, "is_hiring": 0, "snapshot_date": "2026-12-02", "source": "github"}
+{"company_id": "yc:posthog", "github_forks": 6641, "github_repos": 100, "github_stars": 47890, "headcount": 150, "is_hiring": 1, "snapshot_date": "2026-12-02", "source": "github"}
+{"company_id": "yc:supabase", "github_forks": 23985, "github_repos": 100, "github_stars": 175584, "headcount": 120, "is_hiring": 0, "snapshot_date": "2026-12-02", "source": "github"}
