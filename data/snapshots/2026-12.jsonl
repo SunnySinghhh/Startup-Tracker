@@ -5,6 +5,7 @@
 {"company_id": "custom:anthropic", "github_forks": 102249, "github_repos": 100, "github_stars": 747339, "snapshot_date": "2026-12-06", "source": "github"}
 {"company_id": "custom:anthropic", "github_forks": 102405, "github_repos": 100, "github_stars": 748476, "snapshot_date": "2026-12-07", "source": "github"}
 {"company_id": "custom:anthropic", "github_forks": 102535, "github_repos": 100, "github_stars": 749372, "snapshot_date": "2026-12-08", "source": "github"}
+{"company_id": "custom:anthropic", "github_forks": 102655, "github_repos": 100, "github_stars": 750365, "snapshot_date": "2026-12-09", "source": "github"}
 {"company_id": "custom:databricks", "github_forks": 16471, "github_repos": 100, "github_stars": 39401, "snapshot_date": "2026-12-02", "source": "github"}
 {"company_id": "custom:databricks", "github_forks": 16475, "github_repos": 100, "github_stars": 39406, "snapshot_date": "2026-12-03", "source": "github"}
 {"company_id": "custom:databricks", "github_forks": 16477, "github_repos": 100, "github_stars": 39411, "snapshot_date": "2026-12-04", "source": "github"}
@@ -12,6 +13,7 @@
 {"company_id": "custom:databricks", "github_forks": 16480, "github_repos": 100, "github_stars": 39419, "snapshot_date": "2026-12-06", "source": "github"}
 {"company_id": "custom:databricks", "github_forks": 16488, "github_repos": 100, "github_stars": 39423, "snapshot_date": "2026-12-07", "source": "github"}
 {"company_id": "custom:databricks", "github_forks": 16498, "github_repos": 100, "github_stars": 39430, "snapshot_date": "2026-12-08", "source": "github"}
+{"company_id": "custom:databricks", "github_forks": 16504, "github_repos": 100, "github_stars": 39434, "snapshot_date": "2026-12-09", "source": "github"}
 {"company_id": "custom:figma", "github_forks": 2043, "github_repos": 100, "github_stars": 10719, "snapshot_date": "2026-12-02", "source": "github"}
 {"company_id": "custom:figma", "github_forks": 2044, "github_repos": 100, "github_stars": 10725, "snapshot_date": "2026-12-03", "source": "github"}
 {"company_id": "custom:figma", "github_forks": 2048, "github_repos": 100, "github_stars": 10742, "snapshot_date": "2026-12-04", "source": "github"}
@@ -19,12 +21,14 @@
 {"company_id": "custom:figma", "github_forks": 2128, "github_repos": 100, "github_stars": 10950, "snapshot_date": "2026-12-06", "source": "github"}
 {"company_id": "custom:figma", "github_forks": 2129, "github_repos": 100, "github_stars": 10963, "snapshot_date": "2026-12-07", "source": "github"}
 {"company_id": "custom:figma", "github_forks": 2120, "github_repos": 100, "github_stars": 10975, "snapshot_date": "2026-12-08", "source": "github"}
+{"company_id": "custom:figma", "github_forks": 2117, "github_repos": 100, "github_stars": 11002, "snapshot_date": "2026-12-09", "source": "github"}
 {"company_id": "custom:linear", "github_forks": 503, "github_repos": 26, "github_stars": 2285, "snapshot_date": "2026-12-02", "source": "github"}
 {"company_id": "custom:linear", "github_forks": 504, "github_repos": 26, "github_stars": 2287, "snapshot_date": "2026-12-03", "source": "github"}
 {"company_id": "custom:linear", "github_forks": 504, "github_repos": 26, "github_stars": 2289, "snapshot_date": "2026-12-04", "source": "github"}
 {"company_id": "custom:linear", "github_forks": 504, "github_repos": 26, "github_stars": 2291, "snapshot_date": "2026-12-05", "source": "github"}
 {"company_id": "custom:linear", "github_forks": 505, "github_repos": 26, "github_stars": 2291, "snapshot_date": "2026-12-07", "source": "github"}
 {"company_id": "custom:linear", "github_forks": 505, "github_repos": 26, "github_stars": 2299, "snapshot_date": "2026-12-08", "source": "github"}
+{"company_id": "custom:linear", "github_forks": 506, "github_repos": 26, "github_stars": 2300, "snapshot_date": "2026-12-09", "source": "github"}
 {"company_id": "custom:vercel", "github_forks": 83462, "github_repos": 100, "github_stars": 524232, "snapshot_date": "2026-12-02", "source": "github"}
 {"company_id": "custom:vercel", "github_forks": 83310, "github_repos": 100, "github_stars": 524020, "snapshot_date": "2026-12-03", "source": "github"}
 {"company_id": "custom:vercel", "github_forks": 83298, "github_repos": 100, "github_stars": 523265, "snapshot_date": "2026-12-04", "source": "github"}
@@ -32,6 +36,7 @@
 {"company_id": "custom:vercel", "github_forks": 82290, "github_repos": 100, "github_stars": 518826, "snapshot_date": "2026-12-06", "source": "github"}
 {"company_id": "custom:vercel", "github_forks": 82697, "github_repos": 100, "github_stars": 519637, "snapshot_date": "2026-12-07", "source": "github"}
 {"company_id": "custom:vercel", "github_forks": 83959, "github_repos": 100, "github_stars": 523744, "snapshot_date": "2026-12-08", "source": "github"}
+{"company_id": "custom:vercel", "github_forks": 83962, "github_repos": 100, "github_stars": 523873, "snapshot_date": "2026-12-09", "source": "github"}
 {"company_id": "yc:acciojob", "headcount": 120, "is_hiring": 1, "snapshot_date": "2026-12-06", "source": "yc"}
 {"company_id": "yc:agentmart", "headcount": 2, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:agentweb", "headcount": 4, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
@@ -42,6 +47,7 @@
 {"company_id": "yc:airbyte", "github_forks": 6342, "github_repos": 70, "github_stars": 24201, "headcount": 90, "is_hiring": 0, "snapshot_date": "2026-12-06", "source": "github"}
 {"company_id": "yc:airbyte", "github_forks": 6338, "github_repos": 72, "github_stars": 24208, "headcount": 90, "is_hiring": 0, "snapshot_date": "2026-12-07", "source": "github"}
 {"company_id": "yc:airbyte", "github_forks": 6325, "github_repos": 72, "github_stars": 24212, "headcount": 90, "is_hiring": 0, "snapshot_date": "2026-12-08", "source": "github"}
+{"company_id": "yc:airbyte", "github_forks": 6324, "github_repos": 72, "github_stars": 24218, "headcount": 90, "is_hiring": 0, "snapshot_date": "2026-12-09", "source": "github"}
 {"company_id": "yc:airweave", "headcount": 7, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:akiflow", "headcount": 10, "is_hiring": 0, "snapshot_date": "2026-12-08", "source": "yc"}
 {"company_id": "yc:algotest", "headcount": 40, "is_hiring": 0, "snapshot_date": "2026-12-07", "source": "yc"}
@@ -49,12 +55,14 @@
 {"company_id": "yc:arlo-industries", "headcount": 3, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:atlia", "headcount": 2, "is_hiring": 1, "snapshot_date": "2026-12-04", "source": "yc"}
 {"company_id": "yc:authologic", "headcount": 44, "is_hiring": 1, "snapshot_date": "2026-12-04", "source": "yc"}
+{"company_id": "yc:avelian-health", "headcount": 3, "is_hiring": 0, "snapshot_date": "2026-12-09", "source": "yc"}
 {"company_id": "yc:averyiq", "headcount": 3, "is_hiring": 1, "snapshot_date": "2026-12-04", "source": "yc"}
 {"company_id": "yc:bidflow", "headcount": 1, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:biostack-platforms", "headcount": 14, "is_hiring": 1, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:bluumbio", "headcount": 5, "is_hiring": 1, "snapshot_date": "2026-12-05", "source": "yc"}
 {"company_id": "yc:bond", "headcount": 3, "is_hiring": 0, "snapshot_date": "2026-12-04", "source": "yc"}
 {"company_id": "yc:bravi", "headcount": 8, "is_hiring": 0, "snapshot_date": "2026-12-04", "source": "yc"}
+{"company_id": "yc:bravi", "headcount": 8, "is_hiring": 1, "snapshot_date": "2026-12-09", "source": "yc"}
 {"company_id": "yc:brickanta", "headcount": 20, "is_hiring": 1, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:capy", "headcount": 7, "is_hiring": 1, "snapshot_date": "2026-12-04", "source": "yc"}
 {"company_id": "yc:championeffect", "headcount": 2, "is_hiring": 0, "snapshot_date": "2026-12-04", "source": "yc"}
@@ -74,12 +82,14 @@
 {"company_id": "yc:curvenote", "headcount": 8, "is_hiring": 0, "snapshot_date": "2026-12-08", "source": "yc"}
 {"company_id": "yc:decoda-health", "headcount": 19, "is_hiring": 0, "snapshot_date": "2026-12-04", "source": "yc"}
 {"company_id": "yc:decoda-health", "headcount": 19, "is_hiring": 1, "snapshot_date": "2026-12-05", "source": "yc"}
+{"company_id": "yc:dedalus-labs", "headcount": 6, "is_hiring": 1, "snapshot_date": "2026-12-09", "source": "yc"}
 {"company_id": "yc:deploy-robotics", "headcount": 2, "is_hiring": 0, "snapshot_date": "2026-12-06", "source": "yc"}
 {"company_id": "yc:dimely", "headcount": 4, "is_hiring": 1, "snapshot_date": "2026-12-04", "source": "yc"}
 {"company_id": "yc:dimely", "headcount": 4, "is_hiring": 0, "snapshot_date": "2026-12-08", "source": "yc"}
 {"company_id": "yc:duranium", "headcount": 14, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:durate", "headcount": 4, "is_hiring": 1, "snapshot_date": "2026-12-08", "source": "yc"}
 {"company_id": "yc:eloquent-ai", "headcount": 12, "is_hiring": 1, "snapshot_date": "2026-12-03", "source": "yc"}
+{"company_id": "yc:escape", "headcount": 29, "is_hiring": 0, "snapshot_date": "2026-12-09", "source": "yc"}
 {"company_id": "yc:experiential-labs", "headcount": 2, "is_hiring": 1, "snapshot_date": "2026-12-05", "source": "yc"}
 {"company_id": "yc:fernstone", "headcount": 5, "is_hiring": 0, "snapshot_date": "2026-12-07", "source": "yc"}
 {"company_id": "yc:financial-datasets", "headcount": null, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
@@ -88,6 +98,7 @@
 {"company_id": "yc:firebender", "headcount": 1, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:flowtel", "headcount": 5, "is_hiring": 0, "snapshot_date": "2026-12-08", "source": "yc"}
 {"company_id": "yc:fluid", "headcount": 3, "is_hiring": 0, "snapshot_date": "2026-12-06", "source": "yc"}
+{"company_id": "yc:flycode", "headcount": 17, "is_hiring": 0, "snapshot_date": "2026-12-09", "source": "yc"}
 {"company_id": "yc:folsom-ai", "headcount": 2, "is_hiring": 1, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:forge", "headcount": 10, "is_hiring": 1, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:fort", "headcount": 4, "is_hiring": 1, "snapshot_date": "2026-12-03", "source": "yc"}
@@ -100,6 +111,8 @@
 {"company_id": "yc:hammr", "headcount": 10, "is_hiring": 0, "snapshot_date": "2026-12-08", "source": "yc"}
 {"company_id": "yc:imagine-ai", "headcount": 4, "is_hiring": 1, "snapshot_date": "2026-12-08", "source": "yc"}
 {"company_id": "yc:imperfect", "headcount": 6, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
+{"company_id": "yc:increase", "headcount": 40, "is_hiring": 0, "snapshot_date": "2026-12-09", "source": "yc"}
+{"company_id": "yc:inferedge", "headcount": 20, "is_hiring": 0, "snapshot_date": "2026-12-09", "source": "yc"}
 {"company_id": "yc:infinilearn", "headcount": null, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:infinite", "headcount": 8, "is_hiring": 1, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:inloop-robotics", "headcount": 10, "is_hiring": 0, "snapshot_date": "2026-12-06", "source": "yc"}
@@ -109,6 +122,7 @@
 {"company_id": "yc:klarify", "headcount": 3, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:knowtex", "headcount": 35, "is_hiring": 1, "snapshot_date": "2026-12-08", "source": "yc"}
 {"company_id": "yc:limrun", "headcount": 8, "is_hiring": 1, "snapshot_date": "2026-12-06", "source": "yc"}
+{"company_id": "yc:luca-iq", "headcount": 5, "is_hiring": 1, "snapshot_date": "2026-12-09", "source": "yc"}
 {"company_id": "yc:lumier", "headcount": 6, "is_hiring": 0, "snapshot_date": "2026-12-08", "source": "yc"}
 {"company_id": "yc:luthor", "headcount": 6, "is_hiring": 1, "snapshot_date": "2026-12-04", "source": "yc"}
 {"company_id": "yc:mantle-machines", "headcount": 2, "is_hiring": 1, "snapshot_date": "2026-12-03", "source": "yc"}
@@ -122,6 +136,7 @@
 {"company_id": "yc:mogura", "headcount": null, "is_hiring": 0, "snapshot_date": "2026-12-04", "source": "yc"}
 {"company_id": "yc:most-robotic", "headcount": 1, "is_hiring": 0, "snapshot_date": "2026-12-04", "source": "yc"}
 {"company_id": "yc:nox-metals", "headcount": 85, "is_hiring": 1, "snapshot_date": "2026-12-07", "source": "yc"}
+{"company_id": "yc:nucleo", "headcount": 2, "is_hiring": 0, "snapshot_date": "2026-12-09", "source": "yc"}
 {"company_id": "yc:nutation-research", "headcount": 2, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:olympus-auto", "headcount": 10, "is_hiring": 1, "snapshot_date": "2026-12-08", "source": "yc"}
 {"company_id": "yc:onbento", "headcount": 6, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
@@ -129,6 +144,7 @@
 {"company_id": "yc:ontop", "headcount": 128, "is_hiring": 0, "snapshot_date": "2026-12-08", "source": "yc"}
 {"company_id": "yc:opalite-health", "headcount": 3, "is_hiring": 1, "snapshot_date": "2026-12-07", "source": "yc"}
 {"company_id": "yc:operand", "headcount": 12, "is_hiring": 0, "snapshot_date": "2026-12-08", "source": "yc"}
+{"company_id": "yc:parabolic-bio", "headcount": 3, "is_hiring": 1, "snapshot_date": "2026-12-09", "source": "yc"}
 {"company_id": "yc:paradedb", "headcount": 11, "is_hiring": 0, "snapshot_date": "2026-12-04", "source": "yc"}
 {"company_id": "yc:posthog", "github_forks": 6641, "github_repos": 100, "github_stars": 47890, "headcount": 150, "is_hiring": 1, "snapshot_date": "2026-12-02", "source": "github"}
 {"company_id": "yc:posthog", "github_forks": 6656, "github_repos": 100, "github_stars": 47944, "headcount": 150, "is_hiring": 1, "snapshot_date": "2026-12-03", "source": "github"}
@@ -137,14 +153,17 @@
 {"company_id": "yc:posthog", "github_forks": 6706, "github_repos": 100, "github_stars": 48170, "headcount": 150, "is_hiring": 1, "snapshot_date": "2026-12-06", "source": "github"}
 {"company_id": "yc:posthog", "github_forks": 6647, "github_repos": 100, "github_stars": 48235, "headcount": 150, "is_hiring": 1, "snapshot_date": "2026-12-07", "source": "github"}
 {"company_id": "yc:posthog", "github_forks": 6597, "github_repos": 100, "github_stars": 48260, "headcount": 150, "is_hiring": 1, "snapshot_date": "2026-12-08", "source": "github"}
+{"company_id": "yc:posthog", "github_forks": 6602, "github_repos": 100, "github_stars": 48323, "headcount": 150, "is_hiring": 1, "snapshot_date": "2026-12-09", "source": "github"}
 {"company_id": "yc:praxis-robotics", "headcount": 3, "is_hiring": 1, "snapshot_date": "2026-12-06", "source": "yc"}
 {"company_id": "yc:promptarmor", "headcount": null, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
+{"company_id": "yc:propelauth", "headcount": 5, "is_hiring": 0, "snapshot_date": "2026-12-09", "source": "yc"}
 {"company_id": "yc:protoflow-ai", "headcount": 2, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:prototypingio", "headcount": 1, "is_hiring": 0, "snapshot_date": "2026-12-07", "source": "yc"}
 {"company_id": "yc:prox", "headcount": 3, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:pulse-3", "headcount": 25, "is_hiring": 1, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:radical", "headcount": 6, "is_hiring": 1, "snapshot_date": "2026-12-07", "source": "yc"}
 {"company_id": "yc:reactwise", "headcount": 10, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
+{"company_id": "yc:ready", "headcount": 75, "is_hiring": 0, "snapshot_date": "2026-12-09", "source": "yc"}
 {"company_id": "yc:reason", "headcount": 2, "is_hiring": 1, "snapshot_date": "2026-12-04", "source": "yc"}
 {"company_id": "yc:resin-technologies", "headcount": 2, "is_hiring": 0, "snapshot_date": "2026-12-08", "source": "yc"}
 {"company_id": "yc:rhem-labs", "headcount": 5, "is_hiring": 1, "snapshot_date": "2026-12-03", "source": "yc"}
@@ -154,8 +173,11 @@
 {"company_id": "yc:rutter", "headcount": 24, "is_hiring": 0, "snapshot_date": "2026-12-05", "source": "yc"}
 {"company_id": "yc:sauna", "headcount": 20, "is_hiring": 1, "snapshot_date": "2026-12-08", "source": "yc"}
 {"company_id": "yc:sensordev", "headcount": 2, "is_hiring": 0, "snapshot_date": "2026-12-08", "source": "yc"}
+{"company_id": "yc:shortkit", "headcount": 3, "is_hiring": 0, "snapshot_date": "2026-12-09", "source": "yc"}
 {"company_id": "yc:silmaril", "headcount": 4, "is_hiring": 0, "snapshot_date": "2026-12-04", "source": "yc"}
+{"company_id": "yc:sisyphus-labs", "headcount": 1, "is_hiring": 0, "snapshot_date": "2026-12-09", "source": "yc"}
 {"company_id": "yc:sponge", "headcount": 2, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
+{"company_id": "yc:statular", "headcount": 2, "is_hiring": 0, "snapshot_date": "2026-12-09", "source": "yc"}
 {"company_id": "yc:subsets", "headcount": 18, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:substrate", "headcount": 2, "is_hiring": 1, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:supabase", "github_forks": 23985, "github_repos": 100, "github_stars": 175584, "headcount": 120, "is_hiring": 0, "snapshot_date": "2026-12-02", "source": "github"}
@@ -165,6 +187,7 @@
 {"company_id": "yc:supabase", "github_forks": 24053, "github_repos": 100, "github_stars": 175838, "headcount": 120, "is_hiring": 0, "snapshot_date": "2026-12-06", "source": "github"}
 {"company_id": "yc:supabase", "github_forks": 24051, "github_repos": 100, "github_stars": 175684, "headcount": 120, "is_hiring": 0, "snapshot_date": "2026-12-07", "source": "github"}
 {"company_id": "yc:supabase", "github_forks": 24057, "github_repos": 100, "github_stars": 175752, "headcount": 120, "is_hiring": 0, "snapshot_date": "2026-12-08", "source": "github"}
+{"company_id": "yc:supabase", "github_forks": 24104, "github_repos": 100, "github_stars": 175800, "headcount": 120, "is_hiring": 0, "snapshot_date": "2026-12-09", "source": "github"}
 {"company_id": "yc:sweetspot", "headcount": 10, "is_hiring": 0, "snapshot_date": "2026-12-08", "source": "yc"}
 {"company_id": "yc:synara", "headcount": 21, "is_hiring": 0, "snapshot_date": "2026-12-03", "source": "yc"}
 {"company_id": "yc:tempo-2", "headcount": 6, "is_hiring": 1, "snapshot_date": "2026-12-03", "source": "yc"}
